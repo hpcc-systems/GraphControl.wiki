@@ -2,7 +2,7 @@
 
 _The following tools are required to manage and build the sources_
 
-* cmake:  https://cmake.org/
+* cmake:  https://cmake.org/ (add to path during install)
 * git:  https://git-for-windows.github.io/
 * tortoiseGit:  https://tortoisegit.org/
 * VS2015:  https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
