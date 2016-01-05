@@ -108,7 +108,7 @@ _it can be left blank for development_
         cmake ../../FireBreath
 
 ##Compile the sources
-    cmake --build . --config Release
+    cmake --build . --config MinDepRelease
 
 ##To install the plugin
     regsvr32 npHPCCSystemsGraphViewControl.dll
