@@ -108,7 +108,13 @@ _it can be left blank for development_
         cmake ../../FireBreath
 
 ##Compile the sources
-    cmake --build . --config RelWithDebInfo
+* Open a "git bash" shell:
+
+        cd ~/git/build/GraphControl
+        cmake --build . --config RelWithDebInfo
 
 ##To install the plugin
-    regsvr32 npHPCCSystemsGraphViewControl.dll
+* Open a "Command Prompt" shell with administrator privileges:
+
+        cd %UserProfile%\git\build\GraphControl\bin\HPCCSystemsGraphViewControl\RelWithDebInfo
+        regsvr32 npHPCCSystemsGraphViewControl.dll
