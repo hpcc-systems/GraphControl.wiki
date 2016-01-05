@@ -8,7 +8,6 @@ _The following tools are required to manage and build the sources_
 * VS2015:  https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
 
 ##Create development folder
-
 * Open a "git bash" shell:
 
         mkdir ~/git
@@ -22,23 +21,41 @@ _The following tools are required to manage and build the sources_
   * [download page](http://www.boost.org/users/history/version_1_60_0.html) 
   * [direct link](http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.zip/download)
 * Extract the boost_1_60_0 folder from the zip file and copy to your development folder (~/git).
-* Build the boost library
-  * Open a "VS2015 x86 Native Tools Command Prompt" shell:
+* Open a "VS2015 x86 Native Tools Command Prompt" shell:
 
-            cd %UserProfile%\git\boost_1_60_0
-            bootstrap
-            b2 variant=debug variant=release link=static link=shared
+        cd %UserProfile%\git\boost_1_60_0
+        bootstrap
+        b2 variant=debug variant=release link=static link=shared
 
-* expat v2.0.1:  http://sourceforge.net/projects/expat/
-* FreeType v2.4.8:  http://www.freetype.org/
+###expat v2.0.1
+* Open a "git bash" shell:
 
-Note I:  The above libraries will need to be built with VS2015
+        cd ~/git
+        git clone git://git.code.sf.net/p/expat/code_git expat-code_git
+        cd expat
+        git checkout tags/R_2_0_1 -b R_2_0_1
+* In VS2015 open git\expat\expat\expat.dsw (VS2015 Will upgrade the project files)
+  * Select Build/Batch Build...
+  * Select All and Build 
 
-Note II:  Create an "externals" folder next to you git folder and place the third party libraries there, for boost you will place the built libraries, for the others you will unzip to there and build in place.
+###freeType v2.4.8
+* Download the sources from:  
+  * [download page](http://sourceforge.net/projects/freetype/files/freetype2/2.4.8/) 
+  * [direct link](http://sourceforge.net/projects/freetype/files/freetype2/2.4.8/ft248.zip/download)
+* Extract the boost_1_60_0 folder from the zip file and copy to your development folder (~/git).
+* In VS2015 open git\freetype-2.4.8\builds\win32\vc2010\freetype.sln (VS2015 Will upgrade the project files)
+  * Select Build/Batch Build...
+  * Select All and Build 
 
-##Create development folder
-    mkdir ~/git
-    cd ~/git
+###Get Firebreath library
+* Open a "git bash" shell:
+
+    git clone https://github.com/GordonSmith/FireBreath.git
+    cd FireBreath
+    git checkout candidate-6.0.0
+    cd ..
+
+##Download and build third party libraries
 
 ##Get GraphControl Sources
     git clone https://github.com/hpcc-systems/GraphControl.git
@@ -46,11 +63,6 @@ Note II:  Create an "externals" folder next to you git folder and place the thir
     git checkout candidate-6.0.0
     cd ..
 
-##Get Firebreath library
-    git clone https://github.com/GordonSmith/FireBreath.git
-    cd FireBreath
-    git checkout candidate-6.0.0
-    cd ..
 
 ##Get unrestricted (2.4) agg libraries
     git clone https://github.com/GordonSmith/agg.git
