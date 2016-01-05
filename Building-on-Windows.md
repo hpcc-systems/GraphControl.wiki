@@ -111,7 +111,7 @@ _it can be left blank for development_
 * Open a "git bash" shell:
 
         cd ~/git/build/GraphControl
-        cmake --build . --config RelWithDebInfo
+        cmake --build . --config RelWithDebInfo -- -m
 
 ##To install the plugin
 * Open a "Command Prompt" shell with administrator privileges:
