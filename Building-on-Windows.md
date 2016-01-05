@@ -13,6 +13,13 @@ _The following tools are required to manage and build the sources_
         mkdir ~/git
         cd ~/git
 
+##Add digital signature passphrase file (can be blank for development)
+* Open a "git bash" shell:
+
+        cd ~/git
+        mkdir sign
+        echo "" > ./sign/passphrase.txt
+
 ##Download and build third party libraries
 
 ###boost v1.60.0
@@ -25,7 +32,7 @@ _The following tools are required to manage and build the sources_
 
         cd %UserProfile%\git\boost_1_60_0
         bootstrap
-        b2 variant=debug variant=release link=static link=shared
+        b2 variant=debug variant=release link=static link=shared runtime-link=shared runtime-link=static
 
 ###expat v2.0.1
 * Open a "git bash" shell:
@@ -94,8 +101,9 @@ _The following tools are required to manage and build the sources_
 ##Generate GraphControl make files
 * Open a "git bash" shell:
 
-        cd ~/git
-        cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DGRAPHVIZSRC_DIR=../../graphviz-2.26.3 -DAGGSRC_DIR=../../agg -DEXTERNALS_DIRECTORY:PATH=c:/full/path/to/externals ../../FireBreath
+        cd ~/git/build/GraphControl
+        cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DAGGSRC_DIR=../../agg -DATL_INCLUDE_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/include" -DATL_LIBRARY_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/lib" -DBOOST_INCLUDEDIR:PATH=../../boost_1_60_0 -DBOOST_LIBRARYDIR:PATH=../../boost_1_60_0/stage/lib -DEXPAT_INCLUDE_DIR=../../expat/expat/include -DFREETYPE_INCLUDE_DIR_freetype2=../../ft248/freetype-2.4.8/include -DFREETYPE_INCLUDE_DIR_ft2build=../../ft248/freetype-2.4.8/include -DFREETYPE_LIBRARY=../../ft248/freetype-2.4.8/objs/win32/vc2010/freetype248MT.lib -DGRAPHVIZSRC_DIR:PATH=../../graphviz-2.26.3 ../../FireBreath
+        cmake ../../FireBreath
 
 ##Compile the sources
     cmake --build . --config Release
