@@ -47,47 +47,55 @@ _The following tools are required to manage and build the sources_
   * Select Build/Batch Build...
   * Select All and Build 
 
-###Get Firebreath library
+###agg candidate-6.0.0
 * Open a "git bash" shell:
 
-    git clone https://github.com/GordonSmith/FireBreath.git
-    cd FireBreath
-    git checkout candidate-6.0.0
-    cd ..
+        cd ~/git
+        git clone https://github.com/GordonSmith/agg.git
+        cd agg
+        git checkout candidate-6.0.0
+        cd ..
 
-##Download and build third party libraries
+##AT&T Graphviz v2.26.3
+* Open a "git bash" shell:
 
-##Get GraphControl Sources
-    git clone https://github.com/hpcc-systems/GraphControl.git
-    cd GraphControl
-    git checkout candidate-6.0.0
-    cd ..
+        cd ~/git
+        curl -O http://www.graphviz.org/pub/graphviz/stable/SOURCES/graphviz-2.26.3.tar.gz
+        tar xf graphviz-2.26.3.tar.gz
+        rm graphviz-2.26.3.tar.gz
 
+###firebreath candidate-6.0.0
+* Open a "git bash" shell:
 
-##Get unrestricted (2.4) agg libraries
-    git clone https://github.com/GordonSmith/agg.git
-    cd agg
-    git checkout candidate-6.0.0
-    cd ..
+        cd ~/git
+        git clone https://github.com/GordonSmith/FireBreath.git
+        cd FireBreath
+        git checkout candidate-6.0.0
+        cd ..
 
-## Get AT&T Graphviz libraries
-    wget http://www.graphviz.org/pub/graphviz/stable/SOURCES/graphviz-2.26.3.tar.gz
-    tar xf graphviz-2.26.3.tar.gz
-    rm graphviz-2.26.3.tar.gz
-    cd graphviz-2.26.3
-    ./configure
-    cd ..
+###GraphControl candidate-6.0.0
+* Open a "git bash" shell:
 
-##Create general build folder
-    mkdir build
-    cd build
+        cd ~/git
+        git clone https://github.com/hpcc-systems/GraphControl.git
+        cd GraphControl
+        git checkout candidate-6.0.0
+        cd ..
 
-##Create build folder for GraphControl
-    mkdir GraphControl
-    cd GraphControl
+##Create build folder
+* Open a "git bash" shell:
+
+        cd ~/git
+        mkdir build
+        cd build
+        mkdir GraphControl
+        cd GraphControl
 
 ##Generate GraphControl make files
-    cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DGRAPHVIZSRC_DIR=../../graphviz-2.26.3 -DAGGSRC_DIR=../../agg -DEXTERNALS_DIRECTORY:PATH=c:/full/path/to/externals ../../FireBreath
+* Open a "git bash" shell:
+
+        cd ~/git
+        cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DGRAPHVIZSRC_DIR=../../graphviz-2.26.3 -DAGGSRC_DIR=../../agg -DEXTERNALS_DIRECTORY:PATH=c:/full/path/to/externals ../../FireBreath
 
 ##Compile the sources
     cmake --build . --config Release
