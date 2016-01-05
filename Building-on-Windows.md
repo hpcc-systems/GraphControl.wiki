@@ -2,14 +2,33 @@
 
 _The following tools are required to manage and build the sources_
 
-* cmake:  https://cmake.org/ (add to path during install)
 * git:  https://git-for-windows.github.io/
 * tortoiseGit:  https://tortoisegit.org/
+* cmake:  https://cmake.org/ (add to path during install)
 * VS2015:  https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
 
-##Third Party Libraries
+##Create development folder
 
-* boost v1.5.8:  http://www.boost.org/
+* Open a "git bash" shell:
+
+        mkdir ~/git
+        cd ~/git
+
+##Download and build third party libraries
+
+###boost v1.60.0
+
+* Download the sources from:  
+  * [download page](http://www.boost.org/users/history/version_1_60_0.html) 
+  * [direct link](http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.zip/download)
+* Extract the boost_1_60_0 folder from the zip file and copy to your development folder (~/git).
+* Build the boost library
+  * Open a "VS2015 x86 Native Tools Command Prompt" shell:
+
+        cd %UserProfile%\git\boost_1_60_0
+        bootstrap
+        b2 variant=debug variant=release link=static link=shared
+
 * expat v2.0.1:  http://sourceforge.net/projects/expat/
 * FreeType v2.4.8:  http://www.freetype.org/
 
