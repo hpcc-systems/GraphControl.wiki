@@ -25,9 +25,9 @@ _The following tools are required to manage and build the sources_
 * Build the boost library
   * Open a "VS2015 x86 Native Tools Command Prompt" shell:
 
-        cd %UserProfile%\git\boost_1_60_0
-        bootstrap
-        b2 variant=debug variant=release link=static link=shared
+            cd %UserProfile%\git\boost_1_60_0
+            bootstrap
+            b2 variant=debug variant=release link=static link=shared
 
 * expat v2.0.1:  http://sourceforge.net/projects/expat/
 * FreeType v2.4.8:  http://www.freetype.org/
