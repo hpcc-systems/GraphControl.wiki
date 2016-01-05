@@ -34,7 +34,7 @@ _it can be left blank for development_
 
         cd %UserProfile%\git\boost_1_60_0
         bootstrap
-        b2 variant=debug variant=release link=static link=shared runtime-link=shared runtime-link=static
+        b2 variant=debug variant=release runtime-link=shared runtime-link=static
 
 ###expat v2.0.1
 * Open a "git bash" shell:
