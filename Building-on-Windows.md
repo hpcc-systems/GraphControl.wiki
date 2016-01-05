@@ -40,7 +40,7 @@ _it can be left blank for development_
 * Open a "git bash" shell:
 
         cd ~/git
-        git clone git://git.code.sf.net/p/expat/code_git expat-code_git
+        git clone git://git.code.sf.net/p/expat/code_git expat
         cd expat
         git checkout tags/R_2_0_1 -b R_2_0_1
 * In VS2015 open git\expat\expat\expat.dsw (VS2015 Will upgrade the project files)
