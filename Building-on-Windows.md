@@ -104,7 +104,7 @@ _it can be left blank for development_
 * Open a "git bash" shell:
 
         cd ~/git/build/GraphControl
-        cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DAGGSRC_DIR:PATH=../../agg -DATL_INCLUDE_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/include" -DATL_LIBRARY_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/lib" -DBOOST_INCLUDEDIR:PATH=../../boost_1_60_0 -DBOOST_LIBRARYDIR:PATH=../../boost_1_60_0/stage/lib -DEXPAT_INCLUDE_DIRS=../../expat/expat -DFREETYPE_INCLUDE_DIR_freetype2=../../ft248/freetype-2.4.8/include -DFREETYPE_INCLUDE_DIR_ft2build=../../ft248/freetype-2.4.8/include -DFREETYPE_LIBRARY=../../ft248/freetype-2.4.8/objs/win32/vc2010/freetype248MT.lib -DGRAPHVIZSRC_DIR=../../graphviz-2.26.3 ../../FireBreath
+        cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DAGGSRC_DIR:PATH=../../agg -DATL_INCLUDE_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/include" -DATL_LIBRARY_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/lib" -DBOOST_INCLUDEDIR:PATH=../../boost_1_60_0 -DBOOST_LIBRARYDIR:PATH=../../boost_1_60_0/stage/lib -DEXPAT_INCLUDE_DIRS=../../expat/expat -DFREETYPE_INCLUDE_DIR_freetype2=../../freetype-2.4.8/include -DFREETYPE_INCLUDE_DIR_ft2build=../../freetype-2.4.8/include -DFREETYPE_LIBRARY=../../freetype-2.4.8/objs/win32/vc2010/freetype248MT.lib -DGRAPHVIZSRC_DIR=../../graphviz-2.26.3 ../../FireBreath
         cmake ../../FireBreath
 
 ##Compile the sources
