@@ -22,7 +22,7 @@ _it can be left blank for development_
         mkdir sign
         echo "" > ./sign/passphrase.txt
 
-##Download and build third party libraries
+##Download and build
 
 ###boost v1.60.0
 
@@ -65,7 +65,7 @@ _it can be left blank for development_
         git checkout candidate-6.0.0
         cd ..
 
-##AT&T Graphviz v2.26.3
+###AT&T Graphviz v2.26.3
 * Open a "git bash" shell:
 
         cd ~/git
@@ -91,7 +91,7 @@ _it can be left blank for development_
         git checkout candidate-6.0.0
         cd ..
 
-##Create build folder
+###Create build folder
 * Open a "git bash" shell:
 
         cd ~/git
@@ -100,20 +100,20 @@ _it can be left blank for development_
         mkdir GraphControl
         cd GraphControl
 
-##Generate GraphControl make files
+###Generate GraphControl make files
 * Open a "git bash" shell:
 
         cd ~/git/build/GraphControl
         cmake -DCMAKE_BUILD_TYPE=Release -DWITH_SYSTEM_BOOST=1 -DFB_PROJECTS_DIR:PATH=../GraphControl -DAGGSRC_DIR:PATH=../../agg -DATL_INCLUDE_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/include" -DATL_LIBRARY_DIR:FILEPATH="C:/Program Files (x86)/Microsoft Visual Studio 14.0/VC/atlmfc/lib" -DBOOST_INCLUDEDIR:PATH=../../boost_1_60_0 -DBOOST_LIBRARYDIR:PATH=../../boost_1_60_0/stage/lib -DEXPAT_INCLUDE_DIRS=../../expat/expat -DFREETYPE_INCLUDE_DIR_freetype2=../../freetype-2.4.8/include -DFREETYPE_INCLUDE_DIR_ft2build=../../freetype-2.4.8/include -DFREETYPE_LIBRARY=../../freetype-2.4.8/objs/win32/vc2010/freetype248MT.lib -DGRAPHVIZSRC_DIR=../../graphviz-2.26.3 ../../FireBreath
         cmake ../../FireBreath
 
-##Compile the sources
+###Compile the sources
 * Open a "git bash" shell:
 
         cd ~/git/build/GraphControl
         cmake --build . --config RelWithDebInfo -- -m
 
-##To install the plugin
+###To install the plugin
 * Open a "Command Prompt" shell with administrator privileges:
 
         cd %UserProfile%\git\build\GraphControl\bin\HPCCSystemsGraphViewControl\RelWithDebInfo
