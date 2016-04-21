@@ -5,7 +5,7 @@ _The following tools are required to manage and build the sources_
 * git:  https://git-for-windows.github.io/
 * tortoiseGit:  https://tortoisegit.org/
 * cmake:  https://cmake.org/ (add to path during install)
-* VS2015:  https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx (Make sure you choose to install C++ during the installation process. If you did not do that, you can execute the install again, click on modify, and under languages, choose C++)
+* VS2015:  https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx _(Make sure you choose to install C++ during the installation process. If you did not do that, you can execute the install again, click on modify, and under languages, choose C++)_
 
 ##Create development folder
 * Open a "git bash" shell:
@@ -30,7 +30,7 @@ _it can be left blank for development_
   * [download page](http://www.boost.org/users/history/version_1_60_0.html) 
   * [direct link](http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.zip/download)
 * Extract the boost_1_60_0 folder from the zip file and copy to your development folder (~/git).
-* Open a "VS2015 x86 Native Tools Command Prompt" shell:
+* Open a "MSBuild Command Prompt for VS2015" shell found under Start / All Apps / Visual Studio 2015:
 
         cd %UserProfile%\git\boost_1_60_0
         bootstrap
