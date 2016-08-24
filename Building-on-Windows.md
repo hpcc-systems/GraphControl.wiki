@@ -51,7 +51,7 @@ _it can be left blank for development_
 * Download the sources from:  
   * [download page](http://sourceforge.net/projects/freetype/files/freetype2/2.4.8/) 
   * [direct link](http://sourceforge.net/projects/freetype/files/freetype2/2.4.8/ft248.zip/download)
-* Extract the boost_1_60_0 folder from the zip file and copy to your development folder (~/git).
+* Extract the freetype-2.4.8 folder from the zip file and copy to your development folder (~/git).
 * In VS2015 open git\freetype-2.4.8\builds\win32\vc2010\freetype.sln (VS2015 Will upgrade the project files)
   * Select Build/Batch Build...
   * Select All and Build 
