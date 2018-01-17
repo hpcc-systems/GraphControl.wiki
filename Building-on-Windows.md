@@ -4,7 +4,7 @@ _The following tools are required to manage and build the sources_
 
 * git:  https://git-for-windows.github.io/
 * tortoiseGit:  https://tortoisegit.org/
-* cmake:  https://cmake.org/ (add to path during install)
+* cmake 3.8.1:  https://cmake.org/ (add to path during install)
 * VS2015:  https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx _(Make sure you choose to install C++ during the installation process. If you did not do that, you can execute the install again, click on modify, and under languages, choose C++)_
 
 ##Create development folder
