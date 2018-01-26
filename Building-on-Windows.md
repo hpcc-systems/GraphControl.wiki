@@ -69,7 +69,7 @@ _it can be left blank for development_
 * Open a "git bash" shell:
 
         cd ~/git
-        curl -O http://www.graphviz.org/pub/graphviz/stable/SOURCES/graphviz-2.26.3.tar.gz
+        curl -O https://netix.dl.sourceforge.net/project/distrobuild/sources/graphviz-2.26.3.tar.gz
         tar xf graphviz-2.26.3.tar.gz
         rm graphviz-2.26.3.tar.gz
 
